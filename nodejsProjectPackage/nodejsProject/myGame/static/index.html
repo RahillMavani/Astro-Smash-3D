@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- CSS AND RESPONSIVENESS -->
+    <title>Index Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body>
+    <!-- ADDING THE SCRIPTS AND IMPORTING THE MAP -->
+    <script async src="https://unpkg.com/es-module-shims@1.8.0/dist/es-module-shims.js"></script>
+    <script type="importmap">
+        { "imports": {"three": "https://unpkg.com/three@0.169.0/build/three.module.js"} }
+    </script>
+
+    <script type="module" src="JAVA/index.js"></script>
+    <!-- JUST A TEXT -->
+    <h1>HOME</h1>
+    <!--THE BUTTONS TO LOGIN/GAME/404 PAGE -->
+    <div class="overlay-text">
+        <button><a href="LoginPage.html">LOGIN PAGE</a></button>
+        <button><a href="LoadingPage.html">GAME PAGE (GUEST)</a></button>
+        <button><a href="404Page.html">404 PAGE</a></button>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- RESPONSIVENESS -->
+    <title>Briefing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ALL THE CSS CODE (INTERNAL) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            overflow: hidden;
+            background: #000;
+            /* Ensures black bars blend in seamlessly */
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        .bg-image {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+
+            /* DESKTOP DEFAULT: Fill the screen for immersion */
+            object-fit: cover;
+            background-position: center;
+        }
+
+        .minimal-btn {
+            position: absolute;
+            left: 50%;
+            bottom: 15%;
+
+            /* FORCE CENTER ALIGNMENT */
+            transform: translateX(-50%) !important;
+
+            /* Visuals */
+            background-color: rgba(0, 0, 0, 0.4);
+            color: #ffffff;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 24px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: bold;
+            border: 3px solid #ffffff;
+            border-radius: 50px;
+            padding: 15px 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+
+            /* WIDTH CONTROL */
+            width: 300px;
+            text-align: center;
+        }
+
+        .minimal-btn:hover {
+            background-color: #ffffff;
+            color: #000000;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+        }
+
+        /*  MOBILE RESPONSIVENESS  */
+        @media (max-width: 768px) {
+
+            /* 1. Stop the image from zooming in */
+            .bg-image {
+                object-fit: contain;
+                /* Shows the full image without cropping */
+            }
+
+            /* 2. Adjust button size for smaller screens */
+            .minimal-btn {
+                width: 80%;
+                /* Use percentage so it fits any phone width */
+                font-size: 18px;
+                /* Make text slightly smaller */
+                padding: 12px 0;
+                /* Reduce padding */
+                bottom: 10%;
+                /* Move it down slightly */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- LOADING AN IMAGE TO BRIEF ON THE TASKS -->
+    <img src="Images/loadingImage.png" class="bg-image">
+    <!-- A BUTTON TO START THE GAME -->
+    <button id="launch-btn" class="minimal-btn">START GAME</button>
+    <!-- BASICALLY, CARRY THE USER NAME FROM THE FORM TO THE GAME PAGE FOR SCORE COLLECTION -->
+    <script>
+        // Check Login Status
+        const urlParams = new URLSearchParams(window.location.search);
+        const currentUser = urlParams.get('user');
+
+        document.getElementById('launch-btn').onclick = function () {
+            if (currentUser) {
+                window.location.href = "GamePage.html?user=" + currentUser;
+            } else {
+                window.location.href = "GamePage.html";
+            }
+        };
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+[Mon Nov 11 20:47:42.733701 2024] [ssl:warn] [pid 12228:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 20:47:42.818481 2024] [ssl:warn] [pid 12228:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 20:47:42.883332 2024] [mpm_winnt:notice] [pid 12228:tid 452] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Nov 11 20:47:42.883332 2024] [mpm_winnt:notice] [pid 12228:tid 452] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 11 20:47:42.883332 2024] [core:notice] [pid 12228:tid 452] AH00094: Command line: 'd:\\xampp\\apache\\bin\\httpd.exe -d D:/xampp/apache'
+[Mon Nov 11 20:47:42.892308 2024] [mpm_winnt:notice] [pid 12228:tid 452] AH00418: Parent: Created child process 24644
+[Mon Nov 11 20:47:43.585435 2024] [ssl:warn] [pid 24644:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 20:47:43.664212 2024] [ssl:warn] [pid 24644:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 20:47:43.729069 2024] [mpm_winnt:notice] [pid 24644:tid 456] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 11 21:51:21.094064 2024] [ssl:warn] [pid 28324:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 21:51:21.183828 2024] [core:warn] [pid 28324:tid 452] AH00098: pid file D:/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 11 21:51:21.187813 2024] [ssl:warn] [pid 28324:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 21:51:21.251644 2024] [mpm_winnt:notice] [pid 28324:tid 452] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Nov 11 21:51:21.251644 2024] [mpm_winnt:notice] [pid 28324:tid 452] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 11 21:51:21.251644 2024] [core:notice] [pid 28324:tid 452] AH00094: Command line: 'd:\\xampp\\apache\\bin\\httpd.exe -d D:/xampp/apache'
+[Mon Nov 11 21:51:21.260619 2024] [mpm_winnt:notice] [pid 28324:tid 452] AH00418: Parent: Created child process 10928
+[Mon Nov 11 21:51:21.990197 2024] [ssl:warn] [pid 10928:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 21:51:22.073315 2024] [ssl:warn] [pid 10928:tid 456] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Nov 11 21:51:22.135221 2024] [mpm_winnt:notice] [pid 10928:tid 456] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 11 17:37:50.051467 2025] [ssl:warn] [pid 41452:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 11 17:37:50.088502 2025] [core:warn] [pid 41452:tid 452] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 11 17:37:50.091502 2025] [ssl:warn] [pid 41452:tid 452] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 11 17:37:50.452358 2025] [mpm_winnt:notice] [pid 41452:tid 452] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 11 17:37:50.452358 2025] [mpm_winnt:notice] [pid 41452:tid 452] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 11 17:37:50.452358 2025] [core:notice] [pid 41452:tid 452] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Thu Dec 11 17:37:50.456368 2025] [mpm_winnt:notice] [pid 41452:tid 452] AH00418: Parent: Created child process 38584
+[Thu Dec 11 17:37:50.741524 2025] [ssl:warn] [pid 38584:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 11 17:37:50.777564 2025] [ssl:warn] [pid 38584:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 11 17:37:50.810587 2025] [mpm_winnt:notice] [pid 38584:tid 448] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 15 17:55:03.647468 2025] [ssl:warn] [pid 23876:tid 488] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 17:55:03.793041 2025] [core:warn] [pid 23876:tid 488] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 15 17:55:03.798651 2025] [ssl:warn] [pid 23876:tid 488] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 17:55:04.127781 2025] [mpm_winnt:notice] [pid 23876:tid 488] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 15 17:55:04.127781 2025] [mpm_winnt:notice] [pid 23876:tid 488] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 15 17:55:04.127781 2025] [core:notice] [pid 23876:tid 488] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Mon Dec 15 17:55:04.146805 2025] [mpm_winnt:notice] [pid 23876:tid 488] AH00418: Parent: Created child process 36364
+[Mon Dec 15 17:55:04.697398 2025] [ssl:warn] [pid 36364:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 17:55:04.826487 2025] [ssl:warn] [pid 36364:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 17:55:04.907525 2025] [mpm_winnt:notice] [pid 36364:tid 448] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 15 18:12:05.635791 2025] [ssl:warn] [pid 40868:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 18:12:05.799539 2025] [core:warn] [pid 40868:tid 448] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 15 18:12:05.802050 2025] [ssl:warn] [pid 40868:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 18:12:05.887152 2025] [mpm_winnt:notice] [pid 40868:tid 448] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 15 18:12:05.887152 2025] [mpm_winnt:notice] [pid 40868:tid 448] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 15 18:12:05.887152 2025] [core:notice] [pid 40868:tid 448] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Mon Dec 15 18:12:05.898151 2025] [mpm_winnt:notice] [pid 40868:tid 448] AH00418: Parent: Created child process 624
+[Mon Dec 15 18:12:06.595948 2025] [ssl:warn] [pid 624:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 18:12:06.779876 2025] [ssl:warn] [pid 624:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 18:12:06.881992 2025] [mpm_winnt:notice] [pid 624:tid 444] AH00354: Child: Starting 150 worker threads.
+[Mon Dec 15 23:24:28.167872 2025] [ssl:warn] [pid 46892:tid 480] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 23:24:28.290951 2025] [core:warn] [pid 46892:tid 480] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Dec 15 23:24:28.293952 2025] [ssl:warn] [pid 46892:tid 480] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 23:24:28.425632 2025] [mpm_winnt:notice] [pid 46892:tid 480] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Mon Dec 15 23:24:28.425632 2025] [mpm_winnt:notice] [pid 46892:tid 480] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Dec 15 23:24:28.425632 2025] [core:notice] [pid 46892:tid 480] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Mon Dec 15 23:24:28.444637 2025] [mpm_winnt:notice] [pid 46892:tid 480] AH00418: Parent: Created child process 48896
+[Mon Dec 15 23:24:29.028313 2025] [ssl:warn] [pid 48896:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 23:24:29.158477 2025] [ssl:warn] [pid 48896:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Mon Dec 15 23:24:29.240038 2025] [mpm_winnt:notice] [pid 48896:tid 444] AH00354: Child: Starting 150 worker threads.
+[Tue Dec 16 16:38:57.280361 2025] [ssl:warn] [pid 48900:tid 476] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 16 16:38:57.690523 2025] [core:warn] [pid 48900:tid 476] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Tue Dec 16 16:38:57.702258 2025] [ssl:warn] [pid 48900:tid 476] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 16 16:38:58.305470 2025] [mpm_winnt:notice] [pid 48900:tid 476] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Tue Dec 16 16:38:58.305470 2025] [mpm_winnt:notice] [pid 48900:tid 476] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Tue Dec 16 16:38:58.305470 2025] [core:notice] [pid 48900:tid 476] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Tue Dec 16 16:38:58.334990 2025] [mpm_winnt:notice] [pid 48900:tid 476] AH00418: Parent: Created child process 43308
+[Tue Dec 16 16:38:59.021379 2025] [ssl:warn] [pid 43308:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 16 16:38:59.369774 2025] [ssl:warn] [pid 43308:tid 468] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Tue Dec 16 16:38:59.558054 2025] [mpm_winnt:notice] [pid 43308:tid 468] AH00354: Child: Starting 150 worker threads.
+[Wed Dec 17 16:28:55.648072 2025] [ssl:warn] [pid 13444:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 17 16:28:55.765530 2025] [core:warn] [pid 13444:tid 460] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Wed Dec 17 16:28:55.768043 2025] [ssl:warn] [pid 13444:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 17 16:28:56.063899 2025] [mpm_winnt:notice] [pid 13444:tid 460] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Wed Dec 17 16:28:56.063899 2025] [mpm_winnt:notice] [pid 13444:tid 460] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Wed Dec 17 16:28:56.063899 2025] [core:notice] [pid 13444:tid 460] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Wed Dec 17 16:28:56.078419 2025] [mpm_winnt:notice] [pid 13444:tid 460] AH00418: Parent: Created child process 20700
+[Wed Dec 17 16:28:56.592203 2025] [ssl:warn] [pid 20700:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 17 16:28:56.695239 2025] [ssl:warn] [pid 20700:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Wed Dec 17 16:28:56.761717 2025] [mpm_winnt:notice] [pid 20700:tid 448] AH00354: Child: Starting 150 worker threads.
+[Thu Dec 18 02:05:19.564693 2025] [ssl:warn] [pid 43352:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 18 02:05:19.706606 2025] [core:warn] [pid 43352:tid 448] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Thu Dec 18 02:05:19.708690 2025] [ssl:warn] [pid 43352:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 18 02:05:19.930403 2025] [mpm_winnt:notice] [pid 43352:tid 448] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Thu Dec 18 02:05:19.930403 2025] [mpm_winnt:notice] [pid 43352:tid 448] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Thu Dec 18 02:05:19.930403 2025] [core:notice] [pid 43352:tid 448] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Thu Dec 18 02:05:19.947410 2025] [mpm_winnt:notice] [pid 43352:tid 448] AH00418: Parent: Created child process 44884
+[Thu Dec 18 02:05:20.503381 2025] [ssl:warn] [pid 44884:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 18 02:05:20.623560 2025] [ssl:warn] [pid 44884:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Thu Dec 18 02:05:20.697699 2025] [mpm_winnt:notice] [pid 44884:tid 444] AH00354: Child: Starting 150 worker threads.
+[Fri Dec 19 06:29:04.242250 2025] [ssl:warn] [pid 3888:tid 488] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 06:29:04.377320 2025] [core:warn] [pid 3888:tid 488] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Dec 19 06:29:04.385722 2025] [ssl:warn] [pid 3888:tid 488] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 06:29:04.599978 2025] [mpm_winnt:notice] [pid 3888:tid 488] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Fri Dec 19 06:29:04.599978 2025] [mpm_winnt:notice] [pid 3888:tid 488] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Dec 19 06:29:04.599978 2025] [core:notice] [pid 3888:tid 488] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Fri Dec 19 06:29:04.617978 2025] [mpm_winnt:notice] [pid 3888:tid 488] AH00418: Parent: Created child process 17568
+[Fri Dec 19 06:29:05.196095 2025] [ssl:warn] [pid 17568:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 06:29:05.319471 2025] [ssl:warn] [pid 17568:tid 444] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 06:29:05.396906 2025] [mpm_winnt:notice] [pid 17568:tid 444] AH00354: Child: Starting 150 worker threads.
+[Fri Dec 19 12:18:09.290303 2025] [php:error] [pid 17568:tid 1912] [client ::1:55236] PHP Fatal error:  Maximum execution time of 120 seconds exceeded in C:\\Users\\rahil\\Downloads\\nodejsProjectPackage\\xampp\\phpMyAdmin\\libraries\\classes\\Dbal\\DbiMysqli.php on line 209
+[Fri Dec 19 12:18:12.288486 2025] [ssl:warn] [pid 59444:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 12:18:12.420081 2025] [core:warn] [pid 59444:tid 448] AH00098: pid file C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Dec 19 12:18:12.428588 2025] [ssl:warn] [pid 59444:tid 448] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 12:18:12.643278 2025] [mpm_winnt:notice] [pid 59444:tid 448] AH00455: Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.12 configured -- resuming normal operations
+[Fri Dec 19 12:18:12.643278 2025] [mpm_winnt:notice] [pid 59444:tid 448] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Dec 19 12:18:12.643278 2025] [core:notice] [pid 59444:tid 448] AH00094: Command line: 'c:\\users\\rahil\\downloads\\nodejsprojectpackage\\xampp\\apache\\bin\\httpd.exe -d C:/Users/rahil/Downloads/nodejsProjectPackage/xampp/apache'
+[Fri Dec 19 12:18:12.658988 2025] [mpm_winnt:notice] [pid 59444:tid 448] AH00418: Parent: Created child process 26640
+[Fri Dec 19 12:18:13.209144 2025] [ssl:warn] [pid 26640:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 12:18:13.330622 2025] [ssl:warn] [pid 26640:tid 460] AH01909: www.example.com:443:0 server certificate does NOT include an ID which matches the server name
+[Fri Dec 19 12:18:13.409431 2025] [mpm_winnt:notice] [pid 26640:tid 460] AH00354: Child: Starting 150 worker threads.

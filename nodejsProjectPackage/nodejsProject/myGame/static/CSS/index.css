@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Orbitron', sans-serif;
+    background-color: #000;
+}
+
+/* Header Styling */
+h1 {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    top: 10%; /* Moved down slightly */
+    margin: 0;
+    color: #00ffff;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 3.5rem;
+    z-index: 10;
+    text-shadow: 
+        0 0 10px #00ffff,
+        0 0 20px #00ffff,
+        0 0 40px #00ccff;
+}
+
+/* Main Container */
+.overlay-text {
+    position: absolute;
+    top: 55%; /* Centered vertically relative to the new header position */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    
+    background: rgba(0, 0, 0, 0.6); /* Slightly more transparent */
+    backdrop-filter: blur(10px);
+    padding: 60px 80px; /* Bigger padding for a larger box */
+    border-radius: 20px;
+    border: 2px solid #00ffff; /* Thicker cyan border */
+    box-shadow: 
+        0 0 20px rgba(0, 255, 255, 0.2),
+        inset 0 0 20px rgba(0, 255, 255, 0.1); /* Inner glow */
+    z-index: 10;
+    width: 600px; /* Fixed width for consistency */
+}
+
+/* Form Layout: Side-by-Side Inputs */
+.form-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    gap: 40px; /* Space between the two inputs */
+    margin-bottom: 20px;
+}
+
+/* Individual Input Group (Label + Input) */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: flex-start; /* Align labels to the left */
+}
+
+/* Labels */
+label {
+    color: #00ffff;
+    font-size: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 5px #00ffff;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    background: rgba(0, 20, 20, 0.8); /* Darker background */
+    border: 2px solid #005f5f; /* Dimmer border when inactive */
+    border-radius: 8px;
+    color: #fff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    outline: none;
+    transition: 0.3s ease;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Input Focus Glow */
+input:focus {
+    border-color: #00ffff;
+    background: rgba(0, 40, 40, 0.9);
+    box-shadow: 
+        0 0 15px rgba(0, 255, 255, 0.5),
+        inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Button Container */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 60%; /* Buttons slightly narrower than the full width */
+}
+
+/* Button Styling */
+button {
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+    width: 100%;
+    padding: 15px 0;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+}
+
+button:hover {
+    background: #00ffff;
+    color: #000;
+    box-shadow: 0 0 25px #00ffff;
+    transform: scale(1.02);
+}
+
+button a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Background Canvas */
+canvas {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+@media (max-width: 768px) {
+
+    /* 1. Fix the Main Title */
+    h1 {
+        font-size: 2.2rem !important; /* Much smaller text */
+        top: 5%; /* Move it up higher so it doesn't overlap the box */
+        width: 90%; /* Prevent it from touching edges */
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* 2. Fix the Box Container */
+    .overlay-text {
+        width: 85% !important; /* FIT THE SCREEN (No more 600px fixed width) */
+        padding: 30px 20px; /* Less padding to save space */
+        top: 55%; /* Keep vertical position */
+        gap: 15px; /* Less empty space between elements */
+    }
+
+    /* 3. STACK the Inputs (Crucial Fix) */
+    .form-row {
+        flex-direction: column !important; /* Stack inputs top-to-bottom */
+        gap: 15px; /* Space between the stacked inputs */
+        margin-bottom: 10px;
+    }
+
+    /* 4. Fix Button Widths */
+    .button-group {
+        width: 100% !important; /* Make buttons use full width of the box */
+    }
+
+    /* 5. Make Buttons & Inputs Finger-Friendly */
+    button {
+        font-size: 1rem;
+        padding: 12px 0;
+    }
+    
+    input {
+        padding: 12px; /* Smaller padding */
+    }
+}

@@ -1,0 +1,244 @@
+canvas {
+    display: block; /* Removes any default inline-block margin/spacing */
+    position: fixed; /* Keep it fixed in the background */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.overlay-text{
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(25, 0, 255);
+}
+
+#SCORE {
+    position: absolute;
+    top: 40px; /* Aligns vertically with the Earth Text */
+    left: 200px; /* Pushes it to the side so it doesn't overlap Earth */
+    
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    
+    /* Neon Cyan Glow */
+    text-shadow: 
+        0 0 5px #00ffff,
+        0 0 10px #00ffff,
+        0 0 20px #00aaaa;
+        
+    z-index: 100;
+    pointer-events: none; /* click through the text */
+}
+
+#DIFFICULTY {
+    position: absolute;
+    top: 40px;
+    right: 200px; /* Positions it on the right side */
+    
+    color: #f50000;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    
+    /* Neon Red/Orange Glow for danger */
+    text-shadow: 
+        0 0 5px #ff4500,
+        0 0 10px #ff4500,
+        0 0 20px #ff0000;
+        
+    z-index: 100;
+    pointer-events: none;
+}
+
+/* Container */
+#mobile-ui {
+    display: none; /* Hidden on PC */
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    height: 150px;
+    z-index: 999;
+    pointer-events: none;
+    padding: 0 30px; /* Space from edges */
+    box-sizing: border-box;
+}
+
+/* Show only on Mobile */
+@media (max-width: 1024px) {
+    #mobile-ui {
+        display: flex;
+        justify-content: space-between; /* Push Left and Right groups apart */
+        align-items: flex-end; /* Align to bottom */
+    }
+}
+
+/* --- LEFT SIDE (Forward/Back) --- */
+#left-controls {
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#btn-forward, #btn-backward {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid white;
+    color: white;
+    font-size: 24px;
+    touch-action: manipulation;
+}
+
+/* --- RIGHT SIDE (Rotation + Fire) --- */
+#right-controls {
+    pointer-events: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.rot-row {
+    display: flex;
+    gap: 15px;
+}
+
+#btn-left, #btn-right {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid white;
+    color: white;
+    font-size: 24px;
+    touch-action: manipulation;
+}
+
+#btn-fire {
+    width: 135px; /* Wide button */
+    height: 60px;
+    background: rgba(255, 0, 0, 0.4);
+    border: 2px solid red;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    touch-action: manipulation;
+}
+
+#btn-fire:active {
+    background: rgba(255, 0, 0, 0.8);
+}
+
+/* --- RESPONSIVE FIXES FOR MOBILE --- */
+@media (max-width: 768px) {
+    
+    /* 1. Shrink and Move Score/Level to corners */
+    #SCORE {
+        font-size: 1.2rem; /* Much smaller text */
+        top: 10px;
+        left: 20px; /* Stick to left edge */
+    }
+
+    #DIFFICULTY {
+        font-size: 1.2rem;
+        top: 10px;
+        right: 20px; /* Stick to right edge */
+    }
+
+    /* 2. Shrink the Earth Health Bar and move it down */
+    #health-container {
+        top: 50px; /* Move below the score */
+        transform: translate(-50%, 0) scale(0.6); /* Shrink to 60% size */
+        width: 80%; /* Prevent it from being too wide */
+    }
+
+    /* 3. Shrink Player Health Bar */
+    #player-health-container {
+        bottom: 80px; /* Move up above the mobile buttons */
+        left: 20px;
+        transform: scale(0.7); /* Shrink to 70% size */
+        transform-origin: left bottom; /* Anchor it to the corner */
+    }
+
+    /* 4. Hide Coordinates on mobile (Too much clutter) */
+    .overlay-text {
+        display: none; 
+    }
+}
+
+/* --- FINAL MOBILE OVERRIDE --- */
+@media screen and (max-width: 1024px) {
+
+    /* 1. HIDE COORDINATES (Force Hidden) */
+    .overlay-text {
+        display: none !important;
+        visibility: hidden !important;
+        opacity: 0 !important;
+        pointer-events: none !important;
+    }
+
+    /* 2. SHIP HEALTH -> CENTER BOTTOM (Fixed Position) */
+    #player-health-container {
+        position: fixed !important;
+        bottom: 10px !important;
+        left: 50% !important;
+        right: auto !important; /* Clear any desktop positions */
+        top: auto !important;
+        
+        /* Center Horizontally and Scale Down */
+        transform: translateX(-50%) scale(0.6) !important;
+        transform-origin: bottom center !important;
+        
+        width: max-content !important;
+        z-index: 500 !important;
+    }
+
+    /* 3. EARTH HEALTH -> TOP CENTER (Fixed Position) */
+    #health-container {
+        position: fixed !important;
+        top: 10px !important;
+        left: 50% !important;
+        
+        /* Center Horizontally and Scale Down */
+        transform: translateX(-50%) scale(0.5) !important;
+        transform-origin: top center !important;
+        
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+    }
+
+    /* 4. SCORE & LEVEL (Corners) */
+    #SCORE {
+        position: fixed !important;
+        top: 10px !important;
+        left: 10px !important;
+        font-size: 1rem !important;
+        z-index: 500 !important;
+    }
+
+    #DIFFICULTY {
+        position: fixed !important;
+        top: 10px !important;
+        right: 10px !important;
+        font-size: 1rem !important;
+        z-index: 500 !important;
+    }
+    
+    /* 5. BUTTONS (Ensure visibility) */
+    #mobile-ui {
+        display: flex !important;
+        z-index: 1000 !important;
+    }
+}
